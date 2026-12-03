@@ -28,7 +28,7 @@ jobs:
           persist-credentials: false
 
       - name: Setup toolchain
-        uses: watanabe-1/github-actions-common/actions/setup-toolchain@7259e09bb91f1cc32906f9b98f8db0e5a60c4571 # v1.2.8
+        uses: watanabe-1/github-actions-common/actions/setup-toolchain@ab2a5608f4aea0504e405044671d5438da5fe3d9 # v1.2.10
         with:
           node-version: aqua
           bun-version: aqua
@@ -146,7 +146,7 @@ jobs:
           persist-credentials: false
 
       - name: Setup toolchain
-        uses: watanabe-1/github-actions-common/actions/setup-toolchain@7259e09bb91f1cc32906f9b98f8db0e5a60c4571 # v1.2.8
+        uses: watanabe-1/github-actions-common/actions/setup-toolchain@ab2a5608f4aea0504e405044671d5438da5fe3d9 # v1.2.10
         with:
           node-version: aqua
           bun-version: aqua
